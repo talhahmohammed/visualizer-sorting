@@ -6,9 +6,7 @@ This project is a Sorting Visualizer implemented using HTML, CSS, and JavaScript
 
 
 
-## Screenshot
 
-![Screenshot](image/screenshot.PNG)
 
 
 
